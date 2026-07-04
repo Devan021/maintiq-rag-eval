@@ -1,0 +1,4 @@
+{"id":"pump_e05","query":"For PUMP-101 alarm E05, what should I check first?","asset_id":"PUMP-101","expected_doc_ids":["pump_101_troubleshooting"]}
+{"id":"pump_restart","query":"What restart verification is required after replacing the PUMP-101 seal?","asset_id":"PUMP-101","expected_doc_ids":["pump_101_seal_replacement"]}
+{"id":"conveyor_tension","query":"What belt deflection should CONV-22 have during the tension check?","asset_id":"CONV-22","expected_doc_ids":["conv_22_alignment"]}
+{"id":"press_interlock","query":"What should I do if the HP-9 guard interlock fails?","asset_id":"HP-9","expected_doc_ids":["hydraulic_press_hp9_safety"]}

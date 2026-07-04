@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.deepeval/
+*.pyc
+dist/
+build/
+data/eval/results/
+tmp/
+Mechademy_Mock_Interview_Memo.pdf

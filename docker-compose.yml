@@ -1,0 +1,27 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: maintiq-pgvector
+    environment:
+      POSTGRES_USER: maintiq
+      POSTGRES_PASSWORD: maintiq
+      POSTGRES_DB: maintiq
+    ports:
+      - "55432:5432"
+    volumes:
+      - maintiq_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U maintiq -d maintiq"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    container_name: maintiq-redis
+    ports:
+      - "6379:6379"
+    profiles: ["async"]
+
+volumes:
+  maintiq_pgdata:
